@@ -22,7 +22,7 @@ Exemplo inventado: Bento Jatobá morreu em maio de 1933. A busca por "Jatobá" n
 
 *Engana* porque a busca pula nomes que estão no texto. Testado em 29/12/2026: numa edição de 1933, um sobrenome aparecia quatro vezes no texto do PDF, e a busca não mostrou essa edição.
 
-**Vai montar o endereço da busca à mão, ou pedir ao Claude?** O site usa a codificação antiga, Latin-1: "á" é `%E1`, não `%C3%A1`. Com `termo=An%C3%A1polis`, o resultado foi zero falso.
+**Vai montar o endereço da busca à mão, ou pedir ao Claude?** O site usa a codificação antiga, Latin-1: "á" é `%E1`, não `%C3%A1`. Com `termo=An%C3%A1polis`, o resultado foi zero falso. Dica de [JvChaveiro](https://github.com/JvChaveiro), no [PR 446](https://github.com/jotage0410/genealogia-brasil/pull/446).
 
 ## Recenseamento de 1920: do nome à página
 Serve para procurar um sobrenome no estado todo de uma vez e depois ver a página.
@@ -34,7 +34,7 @@ Serve para procurar um sobrenome no estado todo de uma vez e depois ver a págin
 
 Exemplo inventado: "Jatobá, Bento" está no texto perto da página 100. Abra `/page/100`.
 
-*Engana* porque o número da página pode ter saído errado no texto. Olhe também as páginas vizinhas. Testado em 29/12/2026: a conta do "n" bateu nas páginas 17, 19, 29, 31 e 138, e o endereço com o número impresso abriu a 138.
+*Engana* porque o número da página pode ter saído errado no texto. Olhe também as páginas vizinhas. Testado em 29/12/2026: a conta do "n" bateu nas páginas 17, 19, 29, 31 e 138, e o endereço com o número impresso abriu a 138. Dica de [JvChaveiro](https://github.com/JvChaveiro), no [PR 446](https://github.com/jotage0410/genealogia-brasil/pull/446).
 
 ## Anápolis: em qual cartório pedir
 A 1ª Zona do registro civil começou em [01/10/1883](https://www.tjgo.jus.br/files/2026/07%20-%20Julho/Lista_Vacancia.pdf). A 2ª, segundo a issue, abriu em 07/05/1974. Então quem nasceu, casou ou morreu na sede **antes de maio de 1974** está na 1ª Zona.

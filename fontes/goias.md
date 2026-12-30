@@ -1,6 +1,6 @@
 # Goiás
 
-Quem testou e quando: [heitordelima](https://github.com/heitordelima), na [issue 197](https://github.com/jotage0410/genealogia-brasil/issues/197), em 28/12/2026. Guia curto: jornais, donos de terra de 1920, inventários, os cartórios de Anápolis e onde estão os livros de igreja de Pirenópolis e Corumbá.
+Quem testou e quando: [heitordelima](https://github.com/heitordelima), na [issue 197](https://github.com/jotage0410/genealogia-brasil/issues/197), em 28/12/2026. Guia curto: jornais, donos de terra de 1920, inventários, os cartórios de Anápolis e onde estão os livros de igreja de Pirenópolis e Corumbá. O quadro dos livros de Pirenópolis e Corumbá, os papéis de Lisboa e as sesmarias são de [JvChaveiro](https://github.com/JvChaveiro), no [PR 445](https://github.com/jotage0410/genealogia-brasil/pull/445).
 
 ## Pela internet
 
